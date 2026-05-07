@@ -1,0 +1,4 @@
+project_id = "ukbgwdmkcdakxtoyqmdg"
+
+[functions.admin-create-user]
+verify_jwt = false
